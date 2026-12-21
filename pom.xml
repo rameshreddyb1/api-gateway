@@ -52,6 +52,7 @@
 		<dependency>
 			<groupId>org.springframework.cloud</groupId>
 			<artifactId>spring-cloud-starter-gateway</artifactId>
+			<version>5.0.3</version>
 		</dependency>
 
 		<dependency>
